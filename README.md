@@ -1,2 +1,4 @@
-# nus-nextbus-widget
-A home screen and lock screen widget for NUS shuttle bus arrival timings, built on top of the NUS NextBus API
+# nus-commute
+A smart commute companion for NUS students using home screen and lock screen widgets 
+for real-time shuttle bus arrivals and your NUSMods timetable, with intelligent 
+bus suggestions based on your next class.
